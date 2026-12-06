@@ -81,7 +81,7 @@ AI Developer building production-grade intelligent systems at <a href="https://n
 [![Update Daily Quote with LLM](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml/badge.svg?event=workflow_dispatch)](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml)
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-05*
+##### 🌟 *2026-12-06*
 
-###### Creativity is merely seeing the world as it is; innovation is having the audacity to build the world as it should be.
+###### There are two hard things in computer science: cache invalidation, naming things, and apologizing to users.
 <!-- QUOTE:END -->
