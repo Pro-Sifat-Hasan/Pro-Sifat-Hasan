@@ -81,7 +81,7 @@ AI Developer building production-grade intelligent systems at <a href="https://n
 [![Update Daily Quote with LLM](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml/badge.svg?event=workflow_dispatch)](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml)
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-10*
+##### 🌟 *2026-12-11*
 
-###### Success isn’t a lightning strike; it is the quiet, daily friction of a spirit that refuses to wear down.
+###### Curiosity is the compass of the mind; every question you dare to ask carves a new path to wisdom.
 <!-- QUOTE:END -->
