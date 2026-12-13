@@ -81,7 +81,7 @@ AI Developer building production-grade intelligent systems at <a href="https://n
 [![Update Daily Quote with LLM](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml/badge.svg?event=workflow_dispatch)](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml)
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-12*
+##### 🌟 *2026-12-13*
 
-###### "Junior engineers write code to make it work. Senior engineers write code so they can delete it later without breaking production."
+###### There are two hard things in computer science: cache invalidation, naming things, and off-by-one errors.
 <!-- QUOTE:END -->
