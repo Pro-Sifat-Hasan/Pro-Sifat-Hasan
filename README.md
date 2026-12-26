@@ -81,7 +81,7 @@ AI Developer building production-grade intelligent systems at <a href="https://n
 [![Update Daily Quote with LLM](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml/badge.svg?event=workflow_dispatch)](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml)
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-25*
+##### 🌟 *2026-12-26*
 
-###### We are not building artificial minds to replace our own, but forging a cosmic mirror to finally understand what it means to feel.
+###### Success isn't found at the finish line; it is forged in the quiet resilience of every single time you chose not to quit.
 <!-- QUOTE:END -->
