@@ -81,7 +81,7 @@ AI Developer building production-grade intelligent systems at <a href="https://n
 [![Update Daily Quote with LLM](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml/badge.svg?event=workflow_dispatch)](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml)
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-27*
+##### 🌟 *2026-12-28*
 
-###### Never optimize for the code you’re writing today; build for the tired developer who has to debug it at 3 AM tomorrow.
+###### Success isn’t gifted to the relentless; it is carved by the hands of those who refuse to stop hammering at the stone.
 <!-- QUOTE:END -->
