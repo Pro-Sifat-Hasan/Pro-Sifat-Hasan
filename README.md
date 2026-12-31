@@ -81,7 +81,7 @@ AI Developer building production-grade intelligent systems at <a href="https://n
 [![Update Daily Quote with LLM](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml/badge.svg?event=workflow_dispatch)](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml)
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-30*
+##### 🌟 *2026-12-31*
 
-###### Legacy code is just archaeology with extra cursing and a lot more semicolons.
+###### "Junior engineers write code to make it work; senior engineers write code to make it easy to delete."
 <!-- QUOTE:END -->
