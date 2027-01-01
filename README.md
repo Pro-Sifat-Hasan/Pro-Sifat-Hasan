@@ -81,7 +81,7 @@ AI Developer building production-grade intelligent systems at <a href="https://n
 [![Update Daily Quote with LLM](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml/badge.svg?event=workflow_dispatch)](https://github.com/Pro-Sifat-Hasan/Pro-Sifat-Hasan/actions/workflows/daily-quote.yml)
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-31*
+##### 🌟 *2027-01-01*
 
-###### "Junior engineers write code to make it work; senior engineers write code to make it easy to delete."
+###### Success is not built in the spotlight, but forged in the quiet hours when quitting was an option, yet you chose to begin again.
 <!-- QUOTE:END -->
